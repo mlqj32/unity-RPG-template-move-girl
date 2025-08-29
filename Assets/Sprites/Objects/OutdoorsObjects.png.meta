@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 9d92818cddd85644eb7eee385be49afe
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OutdoorsObjects_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -9.903265, y: -7.3226013}
+        - {x: -3.763482, y: -9.666748}
+        - {x: 12.741959, y: -12.741959}
+        - {x: 10.225876, y: -3.3763123}
+        - {x: 6.4302273, y: 0.9032593}
+        - {x: 1.3226109, y: 5.602173}
+        - {x: -6.720435, y: 4.064575}
+        - {x: -9.204352, y: 1.1613007}
+      tessellationDetail: 0
+      bones: []
+      spriteID: b89954fea5d3c504bb27b3cc8e5cf1ff
+      internalID: -265884150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -6, y: 7.602173}
+        - {x: -13.462391, y: 1.8602295}
+        - {x: -14.301086, y: -0.27957153}
+        - {x: -10.881741, y: -1.6021729}
+        - {x: -4.580654, y: -2.7634735}
+        - {x: -0.39782333, y: -2.7634735}
+        - {x: 2.4839172, y: -1.4623871}
+        - {x: 2.903263, y: 2.021515}
+        - {x: -2.5591316, y: 7.3226166}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 863d0420618f55f46b01de8a6fb138b6
+      internalID: 1169408326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -5.3681793, y: 5.184082}
+        - {x: -12.010796, y: -0.7653351}
+        - {x: -12.714767, y: -10.541473}
+        - {x: -1.7329636, y: -13.122726}
+        - {x: 9.6642, y: -10.480118}
+        - {x: 12.714775, y: -0.17329407}
+        - {x: 10.357384, y: 3.7761383}
+      tessellationDetail: 0
+      bones: []
+      spriteID: b67915312efe8ba42a05627bcc8c8563
+      internalID: 1043188291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -4.765335, y: 4.8880615}
+        - {x: -9.010796, y: 0.2960205}
+        - {x: -13.061363, y: -4}
+        - {x: -1.7869263, y: -7.826706}
+        - {x: 3, y: -11.122726}
+        - {x: 9.949432, y: -10.418762}
+        - {x: 13.418747, y: -8.234665}
+        - {x: 13.653412, y: -4.5306854}
+        - {x: 3.826706, y: 3.9494324}
+      tessellationDetail: 0
+      bones: []
+      spriteID: faf5cbfcb3a885f4692c5cbd8da1414a
+      internalID: -940523058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: 3.6749878, y: 9.714775}
+        - {x: -8.296022, y: 10.418747}
+        - {x: -10.245453, y: 4.1840897}
+        - {x: -9.072157, y: -7.111931}
+        - {x: -0.14431381, y: -4.072159}
+        - {x: 12.122726, y: -7.1227264}
+        - {x: 12.94943, y: -1.9494247}
+        - {x: 12.245453, y: 7.306816}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90be7709137c0f2468349ad3bb89681a
+      internalID: -485351055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -3.5306816, y: 6.1840897}
+        - {x: -9.888069, y: 5.3573837}
+        - {x: -10.826702, y: -7.1227264}
+        - {x: -2.7869263, y: -9.122726}
+        - {x: 4.418751, y: -8.18409}
+        - {x: 7.592045, y: -3.5306778}
+        - {x: 6.1840897, y: 3.6534119}
+        - {x: 2.826706, y: 6.418747}
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde105d4e3bd12f4283f302fcda9ee35
+      internalID: -632818796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_6
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -0.1733017, y: 7.888069}
+        - {x: -5.061363, y: 7.1227264}
+        - {x: -8.826698, y: 3.3573914}
+        - {x: -9.530678, y: -3.592041}
+        - {x: -5.1840897, y: -7.888069}
+        - {x: 5.306816, y: -6.9494247}
+        - {x: 9.357384, y: -2.7653427}
+        - {x: 8.418747, y: 3.6534119}
+        - {x: 4.4693146, y: 7.1840897}
+      tessellationDetail: 0
+      bones: []
+      spriteID: d916d5c1097fe0949a706ca9b6a7f0cd
+      internalID: 335480743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_7
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: 1, y: 6.888069}
+        - {x: -4.3573837, y: 6.592041}
+        - {x: -8.357384, y: 4.4693146}
+        - {x: -8.826706, y: -2.9494324}
+        - {x: -7.296028, y: -8.653404}
+        - {x: 5.7761383, y: -7.714775}
+        - {x: 10.530678, y: -4}
+        - {x: 8.653404, y: 1.9494324}
+        - {x: 5.173294, y: 5.48011}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 990ef5df2f134d54c99aabe8cda932ed
+      internalID: -837654985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -7.765341, y: 12.653412}
+        - {x: -11.480112, y: 6.469322}
+        - {x: -11.480112, y: -4}
+        - {x: -12, y: -16}
+        - {x: 15.061363, y: -16}
+        - {x: 14.826704, y: 10.234657}
+        - {x: 9.826704, y: 12.653412}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e4569502ca143e4d8d4f8309c7f337f
+      internalID: 1974288449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_9
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -14.592049, y: 13.653404}
+        - {x: -16, y: -10}
+        - {x: -15, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: be33c1018abf90947abb1909eca00e73
+      internalID: 389571266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_10
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -12}
+        - {x: -12, y: -12.061363}
+        - {x: 13.234657, y: -12.061363}
+        - {x: 16, y: -11}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: b262604c6a86f1947823b1c8f538974a
+      internalID: -926091115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_11
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b00e976ee06c7547a7113b5b4b85f52
+      internalID: 629498726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: 2.1227264, y: 12.122726}
+        - {x: -8.357391, y: 8.837502}
+        - {x: -11.245453, y: 2.2056808}
+        - {x: -14.357391, y: -4.548874}
+        - {x: -15.76535, y: -15.530678}
+        - {x: 14.826706, y: -13.888069}
+        - {x: 14.122726, y: 4.2960205}
+        - {x: 11.061356, y: 12.2960205}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67f75f59d3becda459645813c3b291b2
+      internalID: 101041782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -13, y: 16}
+        - {x: -12.418749, y: 15}
+        - {x: -11.010794, y: -7.5306816}
+        - {x: -4.5306816, y: -14.122726}
+        - {x: 7.765341, y: -14.357388}
+        - {x: 12.765341, y: -12.530682}
+        - {x: 14.592045, y: -8}
+        - {x: 14.592045, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75284aebd6b5d3641843e65c03deb160
+      internalID: -411893325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -14.2960205, y: 16}
+        - {x: -14.061363, y: -14.765339}
+        - {x: -14, y: -16}
+        - {x: 13, y: -16}
+        - {x: 12.888069, y: -8}
+        - {x: 12.653408, y: 13.765339}
+        - {x: 14, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3395a57dfa19a84e81b635d0ddd9849
+      internalID: 627547789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -11.18409, y: 16}
+        - {x: -10.949432, y: -15.234657}
+        - {x: -12, y: -16}
+        - {x: 14.122726, y: -16}
+        - {x: 14.122726, y: 11.765339}
+        - {x: 15, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2428adef87ae1d9468827d262e882b14
+      internalID: -1711993874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -13.184082, y: 15.765343}
+        - {x: -13.653412, y: -8.826706}
+        - {x: -13.122726, y: -13}
+        - {x: -13, y: -16}
+        - {x: 12.357376, y: -16}
+        - {x: 11.888062, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b5fe1f976fd4a47bcdd46e25a94d7f
+      internalID: 1239040895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -14.826706, y: 16}
+        - {x: -13.418751, y: -13.888067}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d25ad96e14cc48409e44a042d9f58b8
+      internalID: 507821506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_18
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -11.765335, y: 10.826704}
+        - {x: -16, y: 11}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 10.357386}
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf68570ff97c5d54aab88676ce948064
+      internalID: -1270238955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_19
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 12.061363, y: -13.888067}
+        - {x: 14.122726, y: -12.18409}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef477e5905c0fe246ad858d9a98abae0
+      internalID: 442025250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OutdoorsObjects_20
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -14, y: 16}
+        - {x: -15.2960205, y: 13}
+        - {x: -11.541473, y: 4.234659}
+        - {x: -6.184082, y: -3.4187489}
+        - {x: 7.5306854, y: -2.9494305}
+        - {x: 11.592041, y: 2.101139}
+        - {x: 15.2960205, y: 4.7039776}
+        - {x: 15.530685, y: 14}
+        - {x: 14, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc87778f3c88774d99cee2e66a23571
+      internalID: -2109028437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      OutdoorsObjects_5: -632818796
+      OutdoorsObjects_8: 1974288449
+      OutdoorsObjects_1: 1169408326
+      OutdoorsObjects_15: -1711993874
+      OutdoorsObjects_16: 1239040895
+      OutdoorsObjects_13: -411893325
+      OutdoorsObjects_7: -837654985
+      OutdoorsObjects_9: 389571266
+      OutdoorsObjects_14: 627547789
+      OutdoorsObjects_11: 629498726
+      OutdoorsObjects_10: -926091115
+      OutdoorsObjects_18: -1270238955
+      OutdoorsObjects_4: -485351055
+      OutdoorsObjects_0: -265884150
+      OutdoorsObjects_6: 335480743
+      OutdoorsObjects_19: 442025250
+      OutdoorsObjects_3: -940523058
+      OutdoorsObjects_20: -2109028437
+      OutdoorsObjects_17: 507821506
+      OutdoorsObjects_12: 101041782
+      OutdoorsObjects_2: 1043188291
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
